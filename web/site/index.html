@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta property="og:site_name" content="Smallbloom" />
+    <meta
+      property="og:title"
+      content="Smallbloom · One small habit at a time"
+    />
+    <meta
+      name="description"
+      content="Smallbloom is a gentle habit tracker. Try the interactive local demo without making an account."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#fffaf3" />
+    <title>Smallbloom · One small habit at a time</title>
+    <link rel="icon" href="assets/flower.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/PlusJakartaSans.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="smallbloom.js" defer></script>
+  </head>
+  <body>
+    <noscript
+      ><style>
+        .platform,
+        #add-habit,
+        #reset-demo {
+          display: none;
+        }
+      </style></noscript
+    >
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header wrap" id="top">
+      <a class="wordmark" href="#top" aria-label="Smallbloom home"
+        ><img
+          src="assets/flower.svg"
+          alt=""
+          width="43"
+          height="43"
+        />smallbloom<span>.</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#how">How it works</a>
+        <a href="#demo">Try the demo</a>
+      </nav>
+      <a class="btn btn-top" href="#preview"
+        >App preview
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 19 19 5M8 5h11v11" /></svg
+      ></a>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="over-dot"></span> A GENTLER HABIT TRACKER
+          </p>
+          <h1 id="hero-title">One small habit<br />at a <em>time.</em></h1>
+          <p>
+            Drink a glass of water. Read a page. Go outside for a minute.
+            Smallbloom makes it easier to do the little things you want to do
+            again tomorrow.
+          </p>
+          <div class="actions" aria-label="App previews">
+            <button
+              class="btn dark platform"
+              data-platform="iOS"
+              aria-haspopup="dialog"
+              type="button"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="7" y="2" width="10" height="20" rx="3" />
+                <path d="M11 18h2" />
+              </svg>
+              <span><small>APP PREVIEW</small>iOS</span>
+            </button>
+            <button
+              class="btn dark platform"
+              data-platform="Android"
+              aria-haspopup="dialog"
+              type="button"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="m6 5 2 3m10-3-2 3M4 16a8 8 0 0 1 16 0zM8 12h.01M16 12h.01"
+                />
+              </svg>
+              <span><small>APP PREVIEW</small>Android</span>
+            </button>
+          </div>
+          <div class="hero-links">
+            <a class="plain hero-note" href="demo/"
+              >Open full demo <span aria-hidden="true">↗</span></a
+            ><a class="plain hero-note" href="#demo"
+              >Try right here <span aria-hidden="true">↘</span></a
+            >
+          </div>
+        </div>
+        <figure
+          class="scene"
+          aria-label="Smallbloom, a little character with headphones, beside the app’s Today screen"
+        >
+          <div class="stage" aria-hidden="true"></div>
+          <div class="orbit" aria-hidden="true"></div>
+          <span class="spark s1" aria-hidden="true">✦</span
+          ><span class="spark s2" aria-hidden="true">✧</span
+          ><span class="spark s3" aria-hidden="true">✦</span>
+          <div class="phone-anchor" aria-hidden="true">
+            <div class="phone">
+              <img
+                src="assets/app-today.webp"
+                width="393"
+                height="852"
+                alt=""
+              />
+            </div>
+          </div>
+          <img
+            class="hero-buddy"
+            src="assets/smallbloom.svg"
+            width="360"
+            height="310"
+            alt=""
+          />
+          <figcaption class="hero-caption">
+            <span></span> Smallbloom / the Today screen
+          </figcaption>
+          <span class="stamp" aria-hidden="true"
+            ><svg viewBox="0 0 110 110">
+              <defs>
+                <path
+                  id="circle"
+                  d="M55 55m-39 0a39 39 0 1 1 78 0a39 39 0 1 1-78 0"
+                />
+              </defs>
+              <text>
+                <textPath href="#circle" startOffset="3%">
+                  GOOD THINGS GROW SLOWLY&nbsp; • &nbsp;
+                </textPath>
+              </text>
+              <path
+                d="M55 70V50m0 9c-10-1-16-6-17-14 8 0 15 3 17 10m0-7c2-9 10-13 18-13-1 8-7 14-18 17"
+              /></svg
+          ></span>
+        </figure>
+      </section>
+      <div class="quiet-band wrap">
+        <span class="band-line"></span>
+        <span>Small wins <b>✦</b> at your pace</span>
+        <span class="band-line"></span>
+      </div>
+
+      <section id="demo" class="demo wrap" aria-labelledby="demo-title">
+        <div class="demo-card">
+          <div class="demo-copy">
+            <p class="eyebrow">
+              <span class="index">01</span> THE INTERACTIVE DEMO
+            </p>
+            <h2 id="demo-title">Your first little <em>win.</em></h2>
+            <p>
+              Tap the circle next to something you’ve done. Watch the day fill
+              up, then look back at yesterday.
+            </p>
+            <div class="demo-local">
+              <span class="lamp"></span
+              ><span>Sample week · saved on this browser</span>
+            </div>
+            <div class="demo-doodle" aria-hidden="true">
+              <svg viewBox="0 0 210 72">
+                <path
+                  d="M4 20c25 15 85 25 110 11 19-11 0-28-12-22-20 11 24 48 94 33m0 0-22-10m22 10-20 13"
+                />
+              </svg>
+            </div>
+          </div>
+          <div id="bench-home">
+            <div class="workbench" aria-label="Interactive habit tracker demo">
+              <header class="bench-header">
+                <div>
+                  <p class="bench-kicker">MY HABITS</p>
+                  <h3 id="bench-heading">Today</h3>
+                </div>
+                <div class="bench-date" id="bench-date">Thu, Mar 19</div>
+              </header>
+              <div
+                class="week"
+                id="week"
+                role="group"
+                aria-label="Choose a day"
+              ></div>
+              <div class="bench-progress">
+                <p id="bench-message" aria-live="polite">A fresh start</p>
+                <div class="progress-label">
+                  <span id="bench-count">0 of 3 habits</span><span>done</span>
+                </div>
+                <progress
+                  id="progress"
+                  value="0"
+                  max="3"
+                  aria-label="Completed habits"
+                ></progress>
+              </div>
+              <div class="habit-list" id="habits"></div>
+              <p id="future" hidden>Check in when this day arrives.</p>
+              <footer class="bench-footer">
+                <button
+                  class="mini"
+                  id="add-habit"
+                  type="button"
+                  aria-haspopup="dialog"
+                >
+                  + Add a habit
+                </button>
+                <button class="mini muted" id="reset-demo" type="button">
+                  Reset sample
+                </button>
+              </footer>
+              <noscript
+                ><p>
+                  Turn on JavaScript to try the interactive demo. The app
+                  screenshots below still work.
+                </p></noscript
+              >
+              <p class="sr" id="notice" role="status"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="how wrap" aria-labelledby="how-title">
+        <div class="section-title">
+          <p class="eyebrow">
+            <span class="index">02</span> MADE FOR REAL DAYS
+          </p>
+          <h2 id="how-title">Getting there, <em>gently.</em></h2>
+          <p>
+            A good habit is one you get to do again. Here’s what that looks like
+            in Smallbloom.
+          </p>
+        </div>
+        <div class="features">
+          <article class="feature feature-peach">
+            <div class="feature-text">
+              <span class="feature-index">01 / START</span>
+              <h3>Make it fit<br />your week.</h3>
+              <p>
+                Add a habit and choose days that fit your week. A day off is a
+                day off.
+              </p>
+            </div>
+            <figure class="app-shot">
+              <img
+                src="assets/app-schedule.webp"
+                width="393"
+                height="852"
+                alt="Smallbloom’s habit editor with a weekday schedule"
+                loading="lazy"
+              />
+            </figure>
+          </article>
+          <article class="feature feature-petal">
+            <div class="feature-text">
+              <span class="feature-index">02 / KEEP GOING</span>
+              <h3>See what’s<br />adding up.</h3>
+              <p>
+                Look back at the week. Smallbloom counts the days you planned,
+                so days off don’t break a streak.
+              </p>
+            </div>
+            <figure class="app-shot">
+              <img
+                src="assets/app-progress.webp"
+                width="393"
+                height="852"
+                alt="Smallbloom’s seven-day progress and current streaks"
+                loading="lazy"
+              />
+            </figure>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="preview"
+        class="preview wrap"
+        aria-labelledby="preview-title"
+      >
+        <div class="preview-art" aria-hidden="true">
+          <span>✦</span
+          ><img src="assets/smallbloom.svg" width="360" height="310" alt="" />
+        </div>
+        <div>
+          <p class="eyebrow">
+            <span class="index">03</span> TAKE A CLOSER LOOK
+          </p>
+          <h2 id="preview-title">Your journal stays<br />with you.</h2>
+          <p>
+            Your check-ins live on your device. Smallbloom is a Flutter
+            prototype for iOS and Android, not a store release. Try the local
+            preview without installing anything.
+          </p>
+          <div class="actions">
+            <button
+              class="btn dark platform"
+              data-platform="iOS"
+              aria-haspopup="dialog"
+              type="button"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="7" y="2" width="10" height="20" rx="3" />
+                <path d="M11 18h2" />
+              </svg>
+              iOS preview
+            </button>
+            <button
+              class="btn dark platform"
+              data-platform="Android"
+              aria-haspopup="dialog"
+              type="button"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="m6 5 2 3m10-3-2 3m-12 8a8 8 0 0 1 16 0zM8 12h.01M16 12h.01"
+                />
+              </svg>
+              Android preview
+            </button>
+          </div>
+          <noscript
+            ><p>
+              See the app screenshots above for a static preview.
+            </p></noscript
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer wrap">
+      <a class="wordmark" href="#top" aria-label="Smallbloom home"
+        ><img
+          src="assets/flower.svg"
+          width="34"
+          height="34"
+          alt=""
+        />smallbloom<span>.</span></a
+      >
+      <p>A local product demo. No trackers, accounts or store listings.</p>
+      <a class="plain" href="#top"
+        >Back to top <span aria-hidden="true">↑</span></a
+      >
+    </footer>
+
+    <dialog id="add-dialog" aria-labelledby="add-title">
+      <button class="close" type="button" data-close aria-label="Close dialog">
+        ×
+      </button>
+      <p class="eyebrow">MY HABITS</p>
+      <h2 id="add-title">Add a habit</h2>
+      <form id="habit-form">
+        <label for="habit-name">Habit name</label>
+        <input
+          id="habit-name"
+          name="habit"
+          autocomplete="off"
+          type="text"
+          required
+          maxlength="44"
+          placeholder="e.g. Stretch"
+          autofocus
+        />
+        <p class="form-help">
+          For this demo, new habits repeat every day from the sample’s Today.
+        </p>
+        <button class="btn dark" type="submit">Add to Today</button>
+      </form>
+    </dialog>
+    <dialog id="platform-dialog" aria-labelledby="platform-title">
+      <button class="close" type="button" data-close aria-label="Close dialog">
+        ×
+      </button>
+      <p class="eyebrow">APP PREVIEW</p>
+      <h2 id="platform-title">Smallbloom</h2>
+      <p id="platform-text"></p>
+      <div id="bench-modal"></div>
+      <div class="platform-links">
+        <a class="plain" href="#demo" data-demo-link
+          >Continue demo on the page <span aria-hidden="true">↘</span></a
+        ><a class="plain" href="demo/"
+          >Open full demo <span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </dialog>
+  </body>
+</html>
